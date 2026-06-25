@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>listado de libros</title>
+    <link rel="stylesheet" href="css/listar.css">
+</head>
+<body>
+    <header>
+        <h1>panel de administracion</h1>
+        <h2>libreria universal</h2>
+
+    </header>
+    <section class="bienvenida">
+        <h3>Catalogo de libros</h3>
+        <p>
+            a continuacion se muestran todos los libros registrados en el sistema
+
+        </p>
+    </section>
+    <main class="contenedor-listado">
+        <div class="card-listado">
+        <table class="tabla-libros">
+            <thead>
+                <tr>
+                    <th>id</th>
+                    <th>titulo</th>
+                    <th>autor</th>
+                    <th>precio</th>
+                </tr>
+            </thead>
+            <tbody id="tabla-libros">
+                <!-- Los libros se mostrarán aquí mediante JavaScript -->
+
+            </table>
+            <div class="acciones">
+                <a href="index.html" class="btn">Volver al dashboard</a>
+            </div>
+
+
+        </div>
+
+    </main>
+    <footer>
+        <p>Sistema de Gestion Bibliografia v1.0</p>
+        <p>Panel de administracion interno-Libreria universal © 2026 </p>
+    </footer>
+    <script src="js/listar.js"></script>
+    
+</body>
+</html>

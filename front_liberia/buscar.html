@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="css\style.css">
+  <title>Buscar Libro</title>
+</head>
+
+<body>
+
+  <header>
+    <h1>Panel de Administración</h1>
+    <h2>Librería Universal</h2>
+  </header>
+
+  <section>
+    <h3>Búsqueda de Libros</h3>
+    <p>Ingresa el ID del libro para consultar su información.</p>
+  </section>
+
+  <main>
+
+    <label for="idLibro">ID del Libro:</label>
+    <input type="number" id="idLibro" placeholder="Ej: 1" />
+
+    <button type="button" onclick="buscarLibro()">
+      Buscar Libro
+    </button>
+
+    <div id="resultado"></div>
+
+  </main>
+
+  <script src="js/buscar.js"></script>
+
+</body>
+</html>
